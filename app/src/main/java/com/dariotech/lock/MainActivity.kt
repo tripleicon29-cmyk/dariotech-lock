@@ -1,5 +1,6 @@
 package com.dariotech.lock
 
+import com.dariotech.lock.R
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -24,7 +25,6 @@ class MainActivity : AppCompatActivity() {
         val unlockInput = findViewById<EditText>(R.id.unlockInput)
         val unlockButton = findViewById<Button>(R.id.unlockButton)
 
-        // --- CHECK EXPIRY: SIKU 1 ---
         val unlockUntil = prefs.getLong("unlockUntil", 0)
         var isUnlocked = prefs.getBoolean("unlocked", false) && System.currentTimeMillis() < unlockUntil
 
