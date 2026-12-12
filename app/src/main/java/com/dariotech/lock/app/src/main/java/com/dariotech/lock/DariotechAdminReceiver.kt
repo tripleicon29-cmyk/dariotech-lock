@@ -12,8 +12,6 @@ class DariotechAdminReceiver : DeviceAdminReceiver() {
         val dpm = context.getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager
         val admin = ComponentName(context, DariotechAdminReceiver::class.java)
         try {
-            dpm.setFactoryResetDisabled(admin, true)
-            dpm.setSafeModeDisabled(admin, true)
             dpm.setUninstallBlocked(admin, context.packageName, true)
             dpm.setStatusBarDisabled(admin, true)
         } catch (e: Exception) {}
