@@ -1,6 +1,6 @@
 package com.dariotech.lock
-
-import com.dariotech.lock.R
+package com.dariotech.lock
+import android.os.Bundle
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
