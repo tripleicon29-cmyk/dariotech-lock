@@ -1,5 +1,5 @@
 package com.dariotech.lock
-
+import com.dariotech.lock.R
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
