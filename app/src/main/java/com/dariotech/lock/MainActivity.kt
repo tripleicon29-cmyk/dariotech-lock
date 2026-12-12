@@ -21,9 +21,8 @@ class MainActivity : AppCompatActivity() {
         val savePhoneButton = findViewById<Button>(R.id.savePhoneButton)
         val mpesaInput = findViewById<EditText>(R.id.mpesaInput)
         val payButton = findViewById<Button>(R.id.payButton)
-        val unlockInput = findViewById<EditText>(R.id.unlockInput)
-        val unlockButton = findViewById<Button>(R.id.unlockButton)
-
+            val unlockInput = findViewById<EditText>(R.id.unlockInput)
+    val unlockButton = findViewById<Button>(R.id.unlockButton)
         val unlockUntil = prefs.getLong("unlockUntil", 0)
         var isUnlocked = prefs.getBoolean("unlocked", false) && System.currentTimeMillis() < unlockUntil
 
