@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/accountView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Weka namba yako"
+        android:textSize="20sp"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kifaa Kimefungwa"
+        android:textSize="18sp"
+        android:textColor="#FF0000"
+        android:gravity="center"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/phoneInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Namba ya Simu"
+        android:textColor="#000000"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/savePhoneButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HIFADHI NAMBA"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/mpesaInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="M-Pesa Code"
+        android:textColor="#000000"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/payButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LIPA NA UPATE CODE"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/unlockInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Weka Unlock Code hapa"
+        android:textColor="#000000"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/unlockButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FUNGUA KIFAA"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
