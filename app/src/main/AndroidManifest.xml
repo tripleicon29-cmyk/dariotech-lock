@@ -18,8 +18,6 @@
             </intent-filter>
         </activity>
     </application>
-
-</manifest>
 <receiver
     android:name=".MyDeviceAdminReceiver"
     android:permission="android.permission.BIND_DEVICE_ADMIN"
@@ -31,3 +29,4 @@
         <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
     </intent-filter>
 </receiver>
+</manifest>
